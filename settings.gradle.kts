@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lab 5"
+rootProject.name = "Lab5Mobile"
 include(":app")
  
